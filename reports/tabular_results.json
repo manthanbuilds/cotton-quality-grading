@@ -1,0 +1,16 @@
+{
+  "val_accuracy": {
+    "hvi_logreg": 0.6604166666666667,
+    "hvi_gb": 0.6645833333333333
+  },
+  "permutation_importance": {
+    "uhml_mm": 0.1709,
+    "strength_gtex": 0.1077,
+    "plus_b_yellowness": 0.0497,
+    "trash_area_pct": 0.039,
+    "rd_reflectance": 0.0372,
+    "micronaire": 0.0365,
+    "uniformity_pct": 0.0136,
+    "short_fiber_pct": 0.0018
+  }
+}

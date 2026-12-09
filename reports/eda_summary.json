@@ -1,0 +1,51 @@
+{
+  "n_samples": 3000,
+  "grade_counts": {
+    "A": 450,
+    "B": 1050,
+    "C": 1050,
+    "D": 450
+  },
+  "mean_hvi_by_grade": {
+    "A": {
+      "micronaire": 4.2,
+      "uhml_mm": 30.28,
+      "strength_gtex": 31.98,
+      "uniformity_pct": 83.31,
+      "short_fiber_pct": 6.96,
+      "rd_reflectance": 77.42,
+      "plus_b_yellowness": 8.19,
+      "trash_area_pct": 0.39
+    },
+    "B": {
+      "micronaire": 4.19,
+      "uhml_mm": 29.04,
+      "strength_gtex": 29.96,
+      "uniformity_pct": 82.39,
+      "short_fiber_pct": 7.71,
+      "rd_reflectance": 75.08,
+      "plus_b_yellowness": 9.14,
+      "trash_area_pct": 0.5
+    },
+    "C": {
+      "micronaire": 4.22,
+      "uhml_mm": 27.88,
+      "strength_gtex": 27.84,
+      "uniformity_pct": 81.55,
+      "short_fiber_pct": 8.4,
+      "rd_reflectance": 73.08,
+      "plus_b_yellowness": 9.97,
+      "trash_area_pct": 0.57
+    },
+    "D": {
+      "micronaire": 4.23,
+      "uhml_mm": 26.69,
+      "strength_gtex": 25.81,
+      "uniformity_pct": 80.63,
+      "short_fiber_pct": 9.26,
+      "rd_reflectance": 70.85,
+      "plus_b_yellowness": 10.91,
+      "trash_area_pct": 0.77
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "HVI only: Logistic Regression": [
+    0.6,
+    0.69,
+    0.7,
+    0.6
+  ],
+  "HVI only: Gradient Boosting": [
+    0.556,
+    0.69,
+    0.71,
+    0.589
+  ],
+  "Image only: CNN": [
+    0.333,
+    0.51,
+    0.581,
+    0.456
+  ],
+  "Fusion: CNN + HVI": [
+    0.656,
+    0.629,
+    0.7,
+    0.789
+  ]
+}

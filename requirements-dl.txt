@@ -1,0 +1,4 @@
+# Full pipeline: everything in requirements.txt + deep learning + tests
+-r requirements.txt
+torch>=2.0
+pytest>=7.0
